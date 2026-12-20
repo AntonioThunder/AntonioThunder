@@ -1,16 +1,17 @@
-## Hi there 👋
+# Good morning, I'm AntonioThunder
 
-<!--
-**AntonioThunder/AntonioThunder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Curiosity-driven developer. Backend engineer.
 
-Here are some ideas to get you started:
+- 🧪 Exploring Python
+- 🔨 Building a data pipeline
+- `Go & Docker`
+- `JavaScript & React`
+- `C++`
+- `Rust & Linux`
+- `OCaml`
+- 💬 Ask me about CSS
+- 🌱 Learning Polish and Arabic
+- 🔭 Currently building a self-hosted dashboard
+- ⚡ I name my servers after Greek gods.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Happy coding!_
